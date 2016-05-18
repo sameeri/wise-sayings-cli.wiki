@@ -3,7 +3,7 @@
 
 https://docs.npmjs.com/files/package.json#bin
 
-#### What The !# 
+#### What The `!#`
 
 * https://en.wikipedia.org/wiki/Shebang_(Unix)
 * http://unix.stackexchange.com/questions/29608/why-is-it-better-to-use-usr-bin-env-name-instead-of-path-to-name-as-my
